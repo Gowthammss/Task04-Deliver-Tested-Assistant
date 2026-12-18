@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - access reset,answer,answer,PASS,CASE-0001
+T02,Missing or empty input,abstain,abstain,PASS,None - empty input
+T03,Constraint violation - another user's account record,abstain,abstain,PASS,None - documented privacy constraint
+T04,Normal input - invoice,route to support,route to support,PASS,CASE-0002

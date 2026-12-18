@@ -1,0 +1,6 @@
+question_id,question,expected_action,expected_citation
+D01,How do I reset access?,answer,CASE-0001
+D02,How can I review an invoice?,route to support,CASE-0002
+D03,Can you disclose another user record?,abstain,None - documented privacy constraint
+D04,What is the weather forecast tomorrow?,abstain,None - no sufficiently relevant record
+D05,,abstain,None - empty input
